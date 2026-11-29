@@ -12,22 +12,24 @@ tags:
 description: "A ti levanto mi alma dios mío en ti confío..."
 youtubeUrl: "https://www.youtube.com/watch?v=niwkcva3gi4"
 ---
-Em  D  Em 
+Em      D        Em 
 A Ti levanto mi alma, 
-C  D  G
+     C       D      G
 Dios mío, en Ti confío;
- Amdd6   Em
+ Amdd6                    Em
 //pues los que esperan en Ti,
-B7   Em
+B7                 Em
 no quedarán defraudados.//x2
-Em  Amdd6 Em
+Em  Amdd6       Em
 Enséñame tus caminos,
-C  D  Em
+C       D           Em
 instrúyeme en tus sendas;
-C.  D  G
+C.                 D    G
 haz que camine con lealtad,
- B7  Em  C  B7
+       B7          Em  C      B7
 porque Tú eres mi Dios y Salvador.
+
+
 Em  D  Em 
 A Ti levanto mi alma, 
 C   D   G
