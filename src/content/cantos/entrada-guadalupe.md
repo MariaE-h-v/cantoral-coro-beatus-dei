@@ -12,132 +12,58 @@ tags:
 description: "Una gran señal apareció en el cielo..."
 youtubeUrl: "https://www.youtube.com/watch?v=vfpquTNtPyQ"
 ---
-B7                  Em
+Bm
 UNA GRAN SEÑAL
-B7                  Em
+F#7              Bm
 APARECIÓ EN EL CIELO
-             D                             G
+      A               D
 UNA MUJER VESTIDA  DE SOL
-               C
+        G
 CON LA LUNA 
-                  G
+A.         D
 BAJO SUS PIES
-                   D                                    C
+         A               G
 Y UNA CORONA DE DOCE ESTRELLAS
-               D           Em
+           B.   Bm
 SOBRE SU CABEZA 
 
-                         C
-ESCUCHA HIJA MIA
-                         G
-INCLINA EL OIDO
-           D               Em
-OLVIDA TU PUEBLO
-           B7          Em
-Y LA CASA PATERNA
-
-                               C
-EL REY ESTÁ PRENDADO
-                         G
-DE TU BELLEZA
-           D               Em
-PÓSTRATE ANTE EL
-           B7          Em
-QUE EL ES TU SEÑOR
-
-                                                  C
-YA ENTRA LA PRINCESA BELLISIMA
-                                                    G
-BESTIDA DE PERLAS Y BROCADO
-           D                     Em
-LA LLEVAN ANTE EL REY
-           B7                                        Em
-VA ENTRANDO EN EL PALACIO REAL
-
-                         C
-HARE QUE TU NOMBRE
-                                                 G
-SE RECUERDE POR GENERACIONES
-           D                               Em
-Y LOS PUEBLOS TE ALABARÁN
-           B7                               Em
-POR LOS SIGLOS DE LOS SIGLOS
-
-                                           C
-GLORIA AL PADRE  Y AL HIJO
-                         G
-Y AL ESPÍRITU SANTO
-             D                                                   Em
-COMO ERA EN EL PRINCIPIO AHORA Y SIEMPRE
-                 B7                                         Em
-POR LOS SIGLOS DE LOS SIGLOS AMEN
-
-
-
-
+ESCUCHA HIJA MIIIRA
+INCLINA EL OIIIDO
+OLVIIIIIDA TU PUEBLO
+Y LA CAAAASA PATEEERNA
 
 UNA GRAN SEÑAL
-AUTOR GILBERTO LEY PEÑA
-TONO  Dm
-
-A7                  Dm
-UNA GRAN SEÑAL
-A7                  Dm
 APARECIÓ EN EL CIELO
-             C                              F
 UNA MUJER VESTIDA  DE SOL
-               Bb
 CON LA LUNA 
-                  F
 BAJO SUS PIES
-                   C                                    Bb
 Y UNA CORONA DE DOCE ESTRELLAS
-               C           Dm
 SOBRE SU CABEZA 
 
-                         Bb
-ESCUCHA HIJA MIA
-                         F
-INCLINA EL OIDO
-           Gm               Dm
-OLVIDA TU PUEBLO
-           A7          Dm
-Y LA CASA PATERNA
+EL REY ESTÁ PRENDAAAADO
+DEEEE TU BELLEEEEZA
+PÓSTRATE ANTE EEEL
+QUE EEEL ES TU SEÑOR
 
-                         C
-EL REY ESTÁ PRENDADO
-                         F
-DE TU BELLEZA
-          Gm               Dm
-PÓSTRATE ANTE EL
-           A7          Dm
-QUE EL ES TU SEÑOR
+UNA GRAN SEÑAL
+APARECIÓ EN EL CIELO
+UNA MUJER VESTIDA  DE SOL
+CON LA LUNA 
+BAJO SUS PIES
+Y UNA CORONA DE DOCE ESTRELLAS
+SOBRE SU CABEZA 
 
-
-
-                                                 C
 YA ENTRA LA PRINCESA BELLISIMA
-                         F
 BESTIDA DE PERLAS Y BROCADO
-          Gm               Dm
-LA LLEVAN ANTE EL REY
-           A7          Dm
+LA LLEEEEVAN ANTE EL REY
 VA ENTRANDO EN EL PALACIO REAL
 
-                         C
-HARE QUE TU NOMBRE
-                         F
-SE RECUERDE POR GENERACIONES
-          Gm               Dm
+HAREEE QUE TU NOOOMBRE
+SE RECUERDE POR GENERACIOOOONES
 Y LOS PUEBLOS TE ALABARÁN
-           A7          Dm
-POR LOS SIGLOS DE LOS SIGLOS
+POR LOS SIIIIGLOS DE LOS SIIIIGLOS
 
-                               C
-GLORIA AL PADRE  Y AL HIJO
-                         F
-Y AL ESPÍRITU SANTO
-          Gm               Dm
+GLORIA AL PADRE  Y AL HIIIIJO
+YYY AL ESPÍRITU SAAANTO
 COMO ERA EN EL PRINCIPIO AHORA Y SIEMPRE
-           A7          Dm
-POR LOS SIGLOS DE LOS SIGLOS AMEN
+POR LOS SIGLOS DE LOS SIGLOS AMEEEN
