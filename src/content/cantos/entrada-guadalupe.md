@@ -27,9 +27,13 @@ Y UNA CORONA DE DOCE ESTRELLAS
            B.   Bm
 SOBRE SU CABEZA 
 
+Bm.             G
 ESCUCHA HIJA MIIIRA
+              D
 INCLINA EL OIIIDO
+    A.           Bm
 OLVIIIIIDA TU PUEBLO
+       F#.        Bm
 Y LA CAAAASA PATEEERNA
 
 UNA GRAN SEÑAL

@@ -16,14 +16,14 @@ D                                A
 Mi alma glorifica al Señor, mi Dios,
 Bm                    F#m
 gózase mi espíritu en mi Salvador.
-G             D   A           D
+G             D   G           D
 El es mi alegría, es mi plenitud,
 G          Em-A7-D   A
 El es todo pa-ra-mí.(2)
 
 Bm             F#7         Bm
 Ha mirado la bajeza de su sierva
-Bm               F#7            Bm
+       A          D            Bm
 muy dichosa me dirán todos los pueblos
 Bm                     B7         Em
 porque en mí ha hecho grandes maravillas
