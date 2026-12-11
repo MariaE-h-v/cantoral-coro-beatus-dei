@@ -1,5 +1,5 @@
 ---
-title: "Misa Domingo III Adviento: Gaudette"
+title: "Misa Domingo III Adviento: Gaudete"
 date: "2026-12-13"
 description: "..."
 tipo: "Misa dominical"
@@ -9,8 +9,8 @@ tags:
   - Domingo
 cantos:
   - momento: "Entrada"
-    indice: "E36"
-    slug: "entrada-ven-senior-no-tardes-mas"
+    indice: "E43"
+    slug: "entrada-gaudette"
     nota: "Canto de reunión para abrir la celebración."
   - momento: "Señor ten piedad"
     indice: "ST02"
@@ -19,8 +19,8 @@ cantos:
     indice: "A04"
     slug: "aleluya-es-grande-el-amor-del-senior"
   - momento: "Ofertorio"
-    indice: "O12"
-    slug: "ofertorio-padre-nuestro-recibid"
+    indice: "O23"
+    slug: "ofertorio-ven-al-altar"
   - momento: "Ofertorio"
     indice: "O11"
     slug: "ofertorio-llevemos-al-señor"
@@ -36,10 +36,10 @@ cantos:
     indice: "CD03"
     slug: "cordero-erdozain"
   - momento: "Comunión"
-    indice: "C54"
-    slug: "comunion-ven-a-nuestro-mundo"
+    indice: "C55"
+    slug: "comunion-veni-emmanuel"
   - momento: "Salida"
-    indice: "M08"
-    slug: "marianos-la-virgen-suena-caminos"
+    indice: "M26"
+    slug: "marianos-alma-redemptoris-mater"
 ---
 
