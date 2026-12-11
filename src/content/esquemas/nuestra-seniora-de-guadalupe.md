@@ -1,0 +1,58 @@
+---
+title: "Misa de Nuestra señora de Guadalupe"
+date: "2026-12-12"
+description: "Esquema para memoria de Nuestra señora de Guadalupe "
+tipo: "Misa memorial"
+tiempo: "Tiempo Adviento"
+tags:
+  - Tiempo Adviento
+  - Nuestra señora de Guadalupe
+cantos:
+  - momento: "Entrada"
+    indice: "E42"
+    slug: "entrada-guadalupe"
+    nota: "Canto de reunion para abrir la celebracion."
+  - momento: "Señor ten piedad"
+    indice: "ST02"
+    slug: "kyrie-gregoriano"
+  - momento: "Gloria"
+    indice: "G01"
+    slug: "gloria-mision-pais"
+  - momento: "Aleluya"
+    indice: "A12"
+    slug: "aleluya-adviento-2-moises-a-saenz"
+  - momento: "Ofertorio"
+    indice: "O21"
+    slug: "ofertorio-junto-a-maria"
+  - momento: "Santo"
+    indice: "S04"
+    slug: "santo-dumas-y-mary"
+  - momento: "Cordero de Dios"
+    indice: "CD01"
+    slug: "cordero-alejandro-mejia"
+  - momento: "Comunión"
+    indice: "M10"
+    slug: "marianos-magnificat"
+  - momento: "Salida"
+    indice: "M20"
+    slug: "marianos-una-entre-todas"
+  - momento: "Serenata"
+    indice: "M26"
+    slug: "marianos-buenos-dias-paloma-blanca"
+  - momento: "Serenata"
+    indice: "M27"
+    slug: "marianos-del-cielo-bajo"
+  - momento: "Serenata"
+    indice: "M28"
+    slug: "marianos-vamos-con-el-alma-llena"
+  - momento: "Serenata"
+    indice: "M29"
+    slug: "marianos-la-guadalupana"
+  - momento: "Serenata"
+    indice: "M30"
+    slug: "marianos-desde-el-cielo-una-hermosa-maniana"
+---
+
+## Notas para el coro
+
+Este esquema para 12 de Dicembre en la memoria de nuestra señora de Guadalupe

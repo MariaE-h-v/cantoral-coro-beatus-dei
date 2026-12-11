@@ -10,28 +10,21 @@ tags:
   - Gloria
 description: "..."
 ---
-D    G   A           D
+D     G   A           D
 Gloria a Dios en el cielo
-G         A     Em
+Bm             Em
 Y en la tierra paz
         G         A       D
-A los hombres que ama el Señor
+A los hombres que ama el Señor (x2)
 
-D      G  A           D
-Gloria a Dios en el cielo
-G         A     Em
-Y en la tierra paz
-        G         A       D
-A los hombres que ama el Señor
-
-          G                 D
+          Bm                 D
 Por tu inmensa gloria te alabamos
     G                 D
 Te bendecimos, te adoramos
   G          D           Em        A
 Teeee glorificamos, te damos graaciaaaaas
 
-G                    D
+Bm                    D
 Señor Dios, Rey celestial
              G        D
 Dios Padre todopoderoso
@@ -42,7 +35,14 @@ Señor Dios, Cordero de Dios
 Em             A
 Hijo del Paaadreeee
 
-         G                   D
+D     G   A           D
+Gloria a Dios en el cielo
+Bm             Em
+Y en la tierra paz
+        G         A       D
+A los hombres que ama el Señor (x2)
+
+         Bm                   D
 Tú que quitas el pecado del mundo
         G             D
 Ten piedaaaaad de nosotros
@@ -51,21 +51,21 @@ Tú que quitas el pecado del mundo
   Em                A
 Atiende nuestras súplicaaaaas
 
-G               D               G  
+Bm               D               G  
 Tú que estás sentado a la dereeeeeecha del 
   D 
 Padre
   G         D        Em     A
 Teeeeeen piedad de nosoooootros
 
-D      G  A           D
+D     G   A           D
 Gloria a Dios en el cielo
-G         A     Em
+Bm             Em
 Y en la tierra paz
         G         A       D
-A los hombres que ama el Señor
+A los hombres que ama el Señor (x2)
 
-G                     D
+Bm                     D
 Porque solo Tú eres Santo
     G                D
 Solo Tú Señor, solo Tú

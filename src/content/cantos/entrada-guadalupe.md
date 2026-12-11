@@ -27,6 +27,7 @@ Y UNA CORONA DE DOCE ESTRELLAS
            B.   Bm
 SOBRE SU CABEZA 
 
+
 Bm.             G
 ESCUCHA HIJA MIIIRA
               D
@@ -36,38 +37,42 @@ OLVIIIIIDA TU PUEBLO
        F#.        Bm
 Y LA CAAAASA PATEEERNA
 
-UNA GRAN SEÑAL
-APARECIÓ EN EL CIELO
-UNA MUJER VESTIDA  DE SOL
-CON LA LUNA 
-BAJO SUS PIES
-Y UNA CORONA DE DOCE ESTRELLAS
-SOBRE SU CABEZA 
 
+Bm.               G
 EL REY ESTÁ PRENDAAAADO
+               D
 DEEEE TU BELLEEEEZA
+   A.          Bm
 PÓSTRATE ANTE EEEL
+      F#m        Bm
 QUE EEEL ES TU SEÑOR
 
-UNA GRAN SEÑAL
-APARECIÓ EN EL CIELO
-UNA MUJER VESTIDA  DE SOL
-CON LA LUNA 
-BAJO SUS PIES
-Y UNA CORONA DE DOCE ESTRELLAS
-SOBRE SU CABEZA 
 
+Bm.                       G
 YA ENTRA LA PRINCESA BELLISIMA
+                       D
 BESTIDA DE PERLAS Y BROCADO
+      A.              Bm
 LA LLEEEEVAN ANTE EL REY
+        F#m                Bm
 VA ENTRANDO EN EL PALACIO REAL
 
+
+Bm               G
 HAREEE QUE TU NOOOMBRE
+                          D
 SE RECUERDE POR GENERACIOOOONES
+       A              D
 Y LOS PUEBLOS TE ALABARÁN
+           F#m               Bm
 POR LOS SIIIIGLOS DE LOS SIIIIGLOS
 
+
+Bm                       G
 GLORIA AL PADRE  Y AL HIIIIJO
+                  D
 YYY AL ESPÍRITU SAAANTO
+      A                             Bm
 COMO ERA EN EL PRINCIPIO AHORA Y SIEMPRE
+          F#m                  Bm
 POR LOS SIGLOS DE LOS SIGLOS AMEEEN
