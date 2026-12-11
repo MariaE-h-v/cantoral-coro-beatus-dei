@@ -11,8 +11,9 @@ tags:
 description: "..."
 youtubeUrl: "https://www.youtube.com/watch?v=Y3xBsWKRFU0"
 ---
+intro: G Bm C D. G
 
-        G   Bm  Am  D7       
+       G.   Bm  Am  D7       
 ¡Aleluya!, ¡Ale-lu-ya!, 
     C   G     C    D7 G  
 ¡Alelu-ya!, ¡Alelu-u-ya!
