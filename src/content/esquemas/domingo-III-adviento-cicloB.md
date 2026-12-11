@@ -39,7 +39,7 @@ cantos:
     indice: "C55"
     slug: "comunion-veni-emmanuel"
   - momento: "Salida"
-    indice: "M26"
+    indice: "M31"
     slug: "marianos-alma-redemptoris-mater"
 ---
 

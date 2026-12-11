@@ -1,6 +1,6 @@
 ---
 title: "Antifona Mariana: Alma redemptoris Mater"
-indice: "M26"
+indice: "M31"
 categoria: "Marianos"
 tipo: "Marianos"
 tiempo: "Adviento"
